@@ -1,0 +1,4 @@
+# Dependencias de PPS_Unidad1
+# El código de las tareas 2-4 solo usa la biblioteca estándar.
+# pytest es necesario únicamente para la suite de la tarea 5.
+pytest>=8.0
