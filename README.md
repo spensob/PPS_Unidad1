@@ -1,7 +1,5 @@
 # PPS_Unidad1 — Prácticas de Evaluación de la Unidad 1
 
-*Puesta en Producción Segura* · Autor: **Sergio Peña Sobrado**
-
 Repositorio con las tareas 2 a 5 de las Prácticas de Evaluación de la Unidad 1.
 
 | Tarea | Qué se pide | Dónde está |
